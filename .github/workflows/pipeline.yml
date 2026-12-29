@@ -46,7 +46,12 @@ jobs:
              pip install pytest httpx
 
         - name: Lancement test automatique avec pytest
-          run: python -m pytest -v
+          run: |
+              if [ -d tests ] && find tests -name 'test_*.py' -print -quit | grep -q .; then
+                python -m pytest -v
+              else
+                echo "Tests non encore disponibles. Étape temporairement ignorée."
+              fi
         
         - name: Verification syntaxe
           run: python -m compileall -q src
