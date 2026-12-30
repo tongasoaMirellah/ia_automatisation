@@ -10,9 +10,20 @@ from prometheus_client import Counter, Gauge, make_asgi_app
 import joblib
 import pandas as pd
 from huggingface_hub import hf_hub_download
+from fastapi.middleware.cors import CORSMiddleware
 
 # initialisation du fastapi
 app = FastAPI(title="API pour la detection anomalie et congestion")
+# Autoriser l'interface Hugging Face à appeler l'API Render
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://mirellah-automatisationTrafic-ReseauML.hf.space"
+    ],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+)
 
 # Identifiant du dépôt Hugging Face
 HF_REPO_ID = "mirellah/automatisation-trafic-reseau"
