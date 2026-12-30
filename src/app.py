@@ -18,7 +18,7 @@ app = FastAPI(title="API pour la detection anomalie et congestion")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://mirellah-automatisationTrafic-ReseauML.hf.space"
+        "https://mirellah-automatisationtrafic-reseauml.hf.space"
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
