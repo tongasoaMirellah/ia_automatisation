@@ -1,0 +1,2 @@
+date,heure,prediction,status,confidence,packets,traffic_bytes,switch_input,switch_discards,action
+2026-12-28,22:33:19,2,ANOMALIE,0.93,0,0,0,0,ACL de blocage injectée sur SWL3 contre l'IP source
