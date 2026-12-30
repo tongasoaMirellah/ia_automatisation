@@ -1,0 +1,16 @@
+pandas
+scikit-learn==1.9.1
+joblib
+scapy
+mlflow
+fastapi
+dvc
+uvicorn
+pydantic
+requests
+prometheus-client
+pytest
+httpx
+certifi>=2026.10.18
+msgpack>=1.2.3
+huggingface_hub
