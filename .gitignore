@@ -1,0 +1,15 @@
+.venv
+_pycache_/
+*._pyc
+
+mlruns/
+mlflow.db
+.env
+*.pem
+*.key
+id_ed25519*
+.dvc/config.local
+
+
+data/raw/*.csv
+data/processed/*.csv
