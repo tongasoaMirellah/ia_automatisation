@@ -1,9 +1,15 @@
-.venv
-_pycache_/
-*._pyc
+
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
 
 mlruns/
 mlflow.db
+
+
 .env
 *.pem
 *.key
