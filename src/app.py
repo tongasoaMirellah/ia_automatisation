@@ -19,7 +19,9 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://huggingface.co",
-        "https://mirellah-automatisationtrafic-reseauml.hf.space"
+        "https://mirellah-automatisationtrafic-reseauml.hf.space",
+        "https://mirellah-automatisationtrafic-reseauml.static.hf.space"
+
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
